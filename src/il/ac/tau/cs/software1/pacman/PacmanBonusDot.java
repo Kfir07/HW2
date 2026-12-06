@@ -17,6 +17,6 @@ public class PacmanBonusDot extends PacmanBonus {
 
 	@Override
 	public float getPrice() {
-		return this.bonusScore;
+		return 12.0f;
 	}
 }
